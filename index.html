@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anand Tiwari</title>
+  <meta name="description" content="Anand Tiwari — Senior Software Engineer at Ciena. I design and build high-performance, scalable distributed systems.">
+
+  <meta property="og:title" content="Anand Tiwari">
+  <meta property="og:description" content="Senior Software Engineer at Ciena. I design and build high-performance, scalable distributed systems.">
+  <meta property="og:url" content="https://anandtiwari.dev">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙️</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="wrap">
+
+    <header class="hero">
+      <h1 class="name">Anand Tiwari</h1>
+      <p class="tagline">
+        I am a Senior Software Engineer at <strong>Ciena</strong>. I design and build
+        high-performance, scalable distributed systems — Kafka pipelines, Akka streaming
+        services, and cloud-native microservices on Kubernetes.
+      </p>
+
+      <nav class="links" aria-label="Social links">
+        <a href="mailto:tiwarianand940@gmail.com" title="Email">Email</a>
+        <a href="https://www.linkedin.com/in/anand-tiwari-4b2a49114/" target="_blank" rel="noopener" title="LinkedIn">LinkedIn</a>
+        <a href="https://github.com/akumartiwari" target="_blank" rel="noopener" title="GitHub">GitHub</a>
+        <a href="https://leetcode.com/u/tiwarianand940/" target="_blank" rel="noopener" title="LeetCode">LeetCode</a>
+        <a href="assets/Anand_Tiwari_Resume.pdf" target="_blank" rel="noopener" title="Resume">Resume</a>
+      </nav>
+    </header>
+
+    <section class="section">
+      <h2>About</h2>
+      <p>
+        Senior Software Engineer with 8+ years of experience designing and delivering
+        high-performance, scalable distributed systems. Proficient in Java, Scala, and Python
+        with deep expertise in object-oriented programming, data structures, and algorithms —
+        consistently ranked in the <strong>top 1,000 on LeetCode</strong>. I build fault-tolerant
+        backend services, Kafka-based data pipelines, and cloud-native microservices on
+        Kubernetes/AWS, owning features end-to-end: requirements, HLD/LLD design, implementation,
+        and production reliability through observability and on-call response.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Experience</h2>
+
+      <article class="role">
+        <div class="role-head">
+          <h3>Software Engineer II — Backend / Distributed Systems</h3>
+          <span class="role-time">Sep 2021 — Present</span>
+        </div>
+        <div class="role-org">Ciena India Pvt Ltd</div>
+        <ul>
+          <li>Designated Responsible Individual (DRI) for distributed service health — runbooks, Prometheus/Grafana dashboards, reduced MTTR.</li>
+          <li>Built scalable distributed applications with Akka Streaming, Kafka, Elasticsearch, and Cassandra, achieving a 25% performance improvement.</li>
+          <li>Built data pipelines processing ~10 GB/s over WebSocket; Kafka ETL reaching 7,000–8,000 QPS via Akka Streaming on multi-host Kubernetes.</li>
+          <li>Led migration of in-memory JVM caching to an independent service, removing CPU/memory bottlenecks.</li>
+          <li>Drove cloud migration of the full MCP solution (300+ components, 50+ microservices) from Docker multi-host to Kubernetes.</li>
+        </ul>
+      </article>
+
+      <article class="role">
+        <div class="role-head">
+          <h3>Software Development Engineer — Backend Services</h3>
+          <span class="role-time">Aug 2019 — Aug 2021</span>
+        </div>
+        <div class="role-org">Remedo Clinitech Pvt Ltd</div>
+        <ul>
+          <li>Elevated service API throughput up to 4x through algorithmic optimization, JVM tuning, and async multi-threading.</li>
+          <li>Designed scalable microservices with HLD/LLD reviews, reducing production incidents via circuit breakers, retries, and bulkheads.</li>
+          <li>Built and maintained RESTful APIs in Java/Spring Boot and Python with thorough test coverage.</li>
+        </ul>
+      </article>
+
+      <article class="role">
+        <div class="role-head">
+          <h3>Associate Software Engineer</h3>
+          <span class="role-time">Nov 2017 — Aug 2019</span>
+        </div>
+        <div class="role-org">Green Apple Solutions Pvt Ltd</div>
+        <ul>
+          <li>Developed full-stack web applications and REST/SOAP APIs integrated with US enterprise clients via CI/CD pipelines.</li>
+          <li>Built foundational expertise in Java, JavaScript, OOP design patterns, and OS fundamentals.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2>Projects</h2>
+
+      <article class="project">
+        <h3>MCP Cloud Migration</h3>
+        <p>Led migration of a 300+ component distributed system from Docker multi-host to Cloud Kubernetes — established monitoring baselines and rollback playbooks as DRI during phased rollout.</p>
+      </article>
+
+      <article class="project">
+        <h3>ATS-IMPORT Data Pipeline</h3>
+        <p>Designed and scaled a service to ingest and process gigabytes of data with high throughput and resiliency, optimizing memory usage, parallelism, and fault tolerance.</p>
+      </article>
+
+      <article class="project">
+        <h3>Employee Management System</h3>
+        <p>Full-stack app (Scala backend + Vue.js frontend) deployed on AWS EC2/S3.</p>
+        <a href="https://github.com/akumartiwari/employee_timesheet-integrations" target="_blank" rel="noopener">github.com/akumartiwari/employee_timesheet-integrations</a>
+      </article>
+
+      <article class="project">
+        <h3>Vendor Integration Platform</h3>
+        <p>Generic, extensible integration platform for enterprise clients via the Lever Portal with full CI/CD automation.</p>
+      </article>
+
+      <article class="project">
+        <h3>Product Invoice Management System</h3>
+        <p>Web app for managing a personal book/invoice library with CRUD operations. Built with Angular 7, MongoDB, Node.js, deployed on EC2.</p>
+        <a href="https://github.com/akumartiwari/meanApp" target="_blank" rel="noopener">github.com/akumartiwari/meanApp</a>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>Java</span><span>Scala</span><span>Python</span><span>JavaScript</span>
+        <span>Kafka</span><span>Akka (Actors/Streams)</span><span>gRPC</span><span>WebSocket</span>
+        <span>Microservices</span><span>AWS</span><span>Kubernetes</span><span>Docker</span>
+        <span>Cassandra</span><span>Elasticsearch</span><span>PostgreSQL</span><span>MySQL</span><span>Redis</span>
+        <span>Prometheus</span><span>Grafana</span><span>CI/CD</span>
+        <span>HLD/LLD</span><span>System Design</span><span>Data Structures &amp; Algorithms</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Accomplishments</h2>
+      <ul class="accomplishments">
+        <li>Ranked top 1,000 on LeetCode.</li>
+        <li>Passed LinkedIn engineering assessment tests — recognized for distributed systems expertise.</li>
+        <li>Extensive experience optimizing RDBMS (PostgreSQL, MySQL) schemas and queries; mentored engineers on database performance.</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <p>Delhi/NCR, India · <a href="mailto:tiwarianand940@gmail.com">tiwarianand940@gmail.com</a></p>
+      <p>&copy; <span id="year"></span> Anand Tiwari</p>
+    </footer>
+
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
